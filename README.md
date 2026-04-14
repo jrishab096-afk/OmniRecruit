@@ -74,4 +74,16 @@ This repository is already prepared with **Docker Orchestration**. To deploy to 
 2. Run `docker-compose up -d` for a detached production cluster.
 
 ---
+
+## 🔐 Security & Authentication (SSH)
+To avoid entering credentials every time you push:
+1. Generate key: `ssh-keygen -t ed25519 -C "your-email@example.com"`
+2. Copy key: `pbcopy < ~/.ssh/id_ed25519.pub`
+3. Add to [GitHub SSH Settings](https://github.com/settings/keys).
+4. Switch to SSH remote:
+   ```bash
+   git remote set-url origin git@github.com:jrishab096-afk/OmniRecruit.git
+   ```
+
+---
 **Developed with ❤️ for elite placement automation.**
